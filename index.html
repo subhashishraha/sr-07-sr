@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f4">
+  <title>For Sumana ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-hearts" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">S <span>♥</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#story">Our Story</a>
+      <a href="#memories">Memories</a>
+      <a href="#reasons">Reasons</a>
+      <a href="#letter">My Letter</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-heart">♥</span> A LITTLE WORLD MADE FOR YOU</p>
+        <h1>Hey, <em>Sumana.</em><br>You're my favourite<br>kind of magic.</h1>
+        <p class="hero-text">I made this little corner of the internet just for you — filled with memories, smiles, and all the things I sometimes find hard to say.</p>
+        <a class="primary-btn" href="#surprise">Open your surprise <span>♡</span></a>
+        <p class="forever-note">Made with love, just for you <span>♥</span></p>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-photo photo-frame">
+          <img src="./images/su4.jpeg" alt="A favourite photo of us" onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')">
+          <div class="placeholder-copy"><span>YOUR PHOTO HERE</span><small>Add images/couple-main.jpg</small></div>
+        </div>
+        <div class="floating-note note-top">you + me <b>♡</b></div>
+        <div class="floating-note note-bottom">my happy place ✨</div>
+        <span class="decor-heart heart-a">♥</span><span class="decor-heart heart-b">♥</span>
+      </div>
+    </section>
+
+    <section class="surprise section" id="surprise">
+      <div class="section-heading">
+        <p class="eyebrow">JUST ONE LITTLE THING</p>
+        <h2>A surprise, <em>for you.</em></h2>
+        <p>Tap the gift. I hope it makes you smile.</p>
+      </div>
+      <button class="gift-wrap" id="giftButton" aria-label="Open your gift">
+        <span class="gift-glow"></span><span class="gift-box">🎁</span><span class="gift-caption">Tap to open</span>
+      </button>
+      <p class="gift-message" id="giftMessage" aria-live="polite">A little reminder: you make ordinary days feel special. ❤️</p>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTERS OF US</p>
+        <h2>Our little <em>story.</em></h2>
+        <p>Every love story is special. These are a few pages from ours.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-dot">♥</span><div><small>THE BEGINNING</small><h3>The day our story started</h3><p>Somehow, one moment became the beginning of so many memories. Add your own first-meeting story here.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot">♥</span><div><small>THE LITTLE THINGS</small><h3>All the moments in between</h3><p>The conversations, silly jokes, unexpected smiles, and tiny moments that mean more than words.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot">♥</span><div><small>STILL MY FAVOURITE</small><h3>And the story goes on...</h3><p>There are so many more memories to make. My favourite part is that there's still more to come.</p></div></article>
+      </div>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</p>
+        <h2>Our favourite <em>memories.</em></h2>
+        <p>Replace these spaces with photos that make you both smile.</p>
+      </div>
+      <div class="gallery">
+        <figure class="memory-card tall"><img src="./images/su4.jpeg" alt="Our memory one" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')"><figcaption>That beautiful day</figcaption><span class="img-hint">Add memory-1.jpg</span></figure>
+        <figure class="memory-card"><img src="./images/su-1.jpeg" alt="Our memory two" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')"><figcaption>My favourite smile</figcaption><span class="img-hint">Add memory-2.jpg</span></figure>
+        <figure class="memory-card"><img src="./images/su5.jpeg" alt="Our memory three" onerror="this.style.display='none';this.parentElement.classList.add('image-placeholder')"><figcaption>Just us being us</figcaption><span class="img-hint">Add memory-3.jpg</span></figure>
+      </div>
+    </section>
+
+    <section class="reasons section" id="reasons">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW OF A MILLION</p>
+        <h2>Reasons I love <em>you.</em></h2>
+        <p>Press the heart to discover one.</p>
+      </div>
+      <div class="reason-card">
+        <div class="big-heart">♥</div>
+        <p class="reason-number" id="reasonNumber">01 / 08</p>
+        <p class="reason-text" id="reasonText">The way your smile makes my day brighter.</p>
+        <button class="outline-btn" id="reasonButton">Another reason <span>♡</span></button>
+      </div>
+    </section>
+
+    <section class="letter section" id="letter">
+      <div class="letter-card">
+        <p class="eyebrow">FROM MY HEART TO YOURS</p>
+        <h2>A little letter<br><em>for Sumana.</em></h2>
+        <p class="letter-body">Dear Sumana,<br><br>Sometimes I may not find the perfect words, but I hope you always know how special you are to me. Thank you for the smiles, the memories, and the little things that make life sweeter. I don't need every day to be perfect — having you to share the moments with makes them beautiful.<br><br>Keep smiling, keep being you. You are loved more than this little website could ever explain.</p>
+        <div class="signature">I Love You <span>♥</span></div>
+      </div>
+    </section>
+
+    <section class="final section">
+      <div class="final-heart">♥</div>
+      <p class="eyebrow">ONE LAST THING</p>
+      <h2>In every version<br>of my tomorrow,<br><em>I choose you.</em></h2>
+      <p class="final-message">I Love You, Sumana ❤️</p>
+      <button class="primary-btn" id="heartButton">Send you a little love <span>♥</span></button>
+      <p class="footer-note">A tiny website. A whole lot of love.</p>
+    </section>
+  </main>
+
+  <footer>Made with <span>♥</span> for Sumana</footer>
+  <script src="script.js"></script>
+</body>
+</html>
